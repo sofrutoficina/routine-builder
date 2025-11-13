@@ -1,0 +1,184 @@
+═══════════════════════════════════════════════════════════
+  🌟 ROUTINE BUILDER - INSTRUCCIONES RÁPIDAS
+═══════════════════════════════════════════════════════════
+
+📁 UBICACIÓN DEL PROYECTO
+-------------------------
+/home/sofrutoficina/routine-builder/
+
+
+🚀 CÓMO ABRIR LA APLICACIÓN
+---------------------------
+
+OPCIÓN 1: Doble Click (MÁS SIMPLE)
+   1. Abre el explorador de archivos
+   2. Navega a: /home/sofrutoficina/routine-builder/
+   3. Haz DOBLE CLICK en "index.html"
+   4. Se abrirá en tu navegador predeterminado
+   ✅ LISTO!
+
+
+OPCIÓN 2: Servidor Local (RECOMENDADO)
+   1. Abre terminal
+   2. Ejecuta:
+      cd /home/sofrutoficina/routine-builder
+      python3 -m http.server 8000
+   3. Abre tu navegador
+   4. Ve a: http://localhost:8000
+   ✅ LISTO!
+
+
+OPCIÓN 3: Arrastrar al Navegador
+   1. Abre tu navegador (Chrome, Firefox, Edge)
+   2. Arrastra "index.html" a la ventana del navegador
+   ✅ LISTO!
+
+
+📋 PRIMEROS PASOS
+-----------------
+
+1. La aplicación se abre en la vista "HOY"
+
+2. CARGAR UNA PLANTILLA (Lo más rápido):
+   • Click en "📋 Cargar Plantilla"
+   • Elige: "Día Laboral" o "Fin de Semana"
+   • ¡Ya tienes una rutina completa!
+
+3. CREAR DESDE CERO:
+   • Mira el panel izquierdo
+   • ARRASTRA bloques (💼 Trabajo, 🏃 Movimiento, etc.)
+   • SUELTA en el calendario central
+   • Click en bloque para editar
+
+4. MARCAR COMO COMPLETADO:
+   • DOBLE CLICK en cualquier bloque
+   • Aparecerá ✓ y se verá en gris
+
+5. GUARDAR TU RUTINA:
+   • Click en "💾 Guardar Rutina"
+   • Ponle un nombre
+   • Ahora es una plantilla personalizada
+
+
+🎯 FUNCIONALIDADES CLAVE
+------------------------
+
+✨ 4 PESTAÑAS PRINCIPALES:
+
+[Hoy]
+  • Tu rutina del día
+  • Drag & drop de bloques
+  • Seguimiento de completados
+  • Gráfico de balance
+
+[Plantillas]
+  • 5 plantillas predefinidas
+  • Tus plantillas personalizadas
+  • Click para cargar cualquiera
+
+[Momentos]
+  • 30+ ideas de micro-pausas
+  • Filtrar por duración (5min, 10min, 15min)
+  • Click para marcar favoritas ⭐
+
+[Ajustes]
+  • Exportar/Importar datos
+  • Hacer backup
+  • Restablecer todo
+
+
+💡 TIPS IMPORTANTES
+-------------------
+
+✅ Todo se guarda AUTOMÁTICAMENTE en tu navegador
+✅ Funciona 100% OFFLINE (sin internet)
+✅ Es PRIVADO (nada se envía a ningún servidor)
+
+⚠️ HAZ BACKUPS REGULARMENTE:
+   • Ve a Ajustes → "📥 Exportar Rutinas"
+   • Guarda el archivo JSON en lugar seguro
+   • Si borras caché del navegador, pierdes datos
+
+
+🎨 7 CATEGORÍAS DE BLOQUES
+---------------------------
+
+💼 Trabajo/Productividad
+🏃 Movimiento (ejercicio, deporte)
+🎨 Descanso Activo (hobbies, lectura)
+🛋️ Descanso Pasivo (siestas, relajación)
+👥 Conexión Social
+🧘 Autocuidado (meditación, higiene)
+📚 Crecimiento (aprendizaje)
+
+
+📦 PLANTILLAS INCLUIDAS
+-----------------------
+
+1. 💼 Día Laboral
+   → Rutina balanceada 9-22h con pausas
+
+2. 🌟 Fin de Semana
+   → Relajado, énfasis en descanso
+
+3. 🛋️ Día de Recuperación
+   → Para cuando necesitas descansar
+
+4. 🚀 Día Intenso
+   → Mucho trabajo + pausas obligatorias
+
+5. ⚡ ADHD Simplificado
+   → Solo 3 bloques, máxima simplicidad
+
+
+🔧 SOLUCIÓN DE PROBLEMAS
+------------------------
+
+❌ "No se guardan mis datos"
+   ✅ No uses modo incógnito/privado
+   ✅ Permite localStorage en tu navegador
+
+❌ "Perdí mis rutinas"
+   ✅ Si borraste caché, se pierden
+   ✅ Importa tu backup (Ajustes → Importar)
+
+❌ "Drag & drop no funciona"
+   ✅ En móvil: usa "Cargar Plantilla"
+   ✅ O añade bloques manualmente
+
+❌ "Quiero mover bloques de orden"
+   ✅ Edita la hora de inicio del bloque
+   ✅ O elimina y vuelve a crear
+
+
+📖 DOCUMENTACIÓN COMPLETA
+-------------------------
+
+Para instrucciones detalladas, abre:
+   → README.md (en la misma carpeta)
+
+
+🎯 FILOSOFÍA
+------------
+
+Esta NO es una app de productividad tradicional.
+
+ES una herramienta de BIENESTAR:
+
+✓ Estructura sin presión
+✓ Celebra lo que SÍ hiciste
+✓ Sin penalizaciones
+✓ Sin comparaciones sociales
+✓ Balance > Eficiencia máxima
+
+Tu salud mental > Completar tareas
+
+
+═══════════════════════════════════════════════════════════
+  🎉 ¡DISFRUTA CREANDO RUTINAS BALANCEADAS!
+═══════════════════════════════════════════════════════════
+
+Recuerda: El objetivo no es la rutina perfecta,
+sino días más balanceados y sostenibles.
+
+✨ Que tengas excelentes rutinas ✨

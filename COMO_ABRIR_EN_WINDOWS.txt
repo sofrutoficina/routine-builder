@@ -1,0 +1,139 @@
+═══════════════════════════════════════════════════════════
+  🪟 CÓMO ABRIR LA APLICACIÓN DESDE WINDOWS
+═══════════════════════════════════════════════════════════
+
+Estás en WSL (Windows Subsystem for Linux), así que aquí te
+explico cómo abrir la aplicación desde Windows:
+
+
+📁 UBICACIÓN EN WINDOWS
+-----------------------
+
+La carpeta del proyecto en WSL se puede acceder desde Windows en:
+
+\\wsl$\Ubuntu\home\sofrutoficina\routine-builder
+
+O también en:
+
+C:\Users\usuari\AppData\Local\Packages\CanonicalGroupLimited...\LocalState\rootfs\home\sofrutoficina\routine-builder
+
+
+🚀 MÉTODO 1: Explorador de Windows (MÁS FÁCIL)
+----------------------------------------------
+
+1. Abre el Explorador de Archivos de Windows
+
+2. En la barra de direcciones, escribe:
+   \\wsl$\Ubuntu\home\sofrutoficina\routine-builder
+
+3. Presiona ENTER
+
+4. Verás todos los archivos del proyecto
+
+5. HAZ DOBLE CLICK en "index.html"
+
+6. Se abrirá en tu navegador predeterminado
+
+✅ ¡LISTO!
+
+
+🌐 MÉTODO 2: Desde WSL con Navegador de Windows
+-----------------------------------------------
+
+1. Abre tu terminal de Ubuntu (WSL)
+
+2. Ejecuta estos comandos:
+   cd /home/sofrutoficina/routine-builder
+   explorer.exe index.html
+
+3. Se abrirá automáticamente en tu navegador de Windows
+
+✅ ¡LISTO!
+
+
+🔧 MÉTODO 3: Servidor Local (RECOMENDADO)
+-----------------------------------------
+
+1. Abre tu terminal de Ubuntu (WSL)
+
+2. Ejecuta:
+   cd /home/sofrutoficina/routine-builder
+   python3 -m http.server 8000
+
+3. Abre tu navegador de Windows (Chrome, Edge, Firefox)
+
+4. Ve a esta dirección:
+   http://localhost:8000
+
+✅ ¡LISTO!
+
+Para detener el servidor: Presiona CTRL+C en la terminal
+
+
+📌 CREAR ACCESO DIRECTO EN WINDOWS
+----------------------------------
+
+Para abrir la aplicación rápidamente:
+
+1. Navega a: \\wsl$\Ubuntu\home\sofrutoficina\routine-builder
+
+2. Haz CLICK DERECHO en "index.html"
+
+3. Selecciona "Enviar a" → "Escritorio (crear acceso directo)"
+
+4. Ahora tienes un icono en tu escritorio
+
+5. ¡DOBLE CLICK y se abre la app!
+
+
+🎯 RECOMENDACIÓN
+----------------
+
+Usa el MÉTODO 1 (Explorador de Windows + Doble click)
+→ Es lo más simple y rápido
+→ No requiere comandos
+→ Funciona siempre
+
+
+⚠️ IMPORTANTE
+-------------
+
+• La aplicación funciona 100% OFFLINE
+• Todos los datos se guardan en el navegador
+• Si cambias de navegador, tus datos NO se transfieren
+• HAZ BACKUPS regularmente (Ajustes → Exportar)
+
+
+💡 COPIAR A UBICACIÓN MÁS ACCESIBLE (OPCIONAL)
+----------------------------------------------
+
+Si quieres tener la app en una ubicación más fácil:
+
+1. Copia toda la carpeta "routine-builder"
+
+2. Pégala en:
+   C:\Users\usuari\Desktop\
+   o
+   C:\Users\usuari\Documents\
+
+3. Ahora puedes acceder más fácilmente desde Windows
+
+
+🖥️ USO EN DIFERENTES NAVEGADORES
+---------------------------------
+
+La app funciona en:
+✅ Google Chrome (Recomendado)
+✅ Microsoft Edge
+✅ Firefox
+✅ Opera
+✅ Brave
+
+Cada navegador guarda los datos por separado.
+
+
+═══════════════════════════════════════════════════════════
+  ¿DUDAS? LEE "INSTRUCCIONES_RAPIDAS.txt" o "README.md"
+═══════════════════════════════════════════════════════════
+
+✨ ¡Disfruta tu Routine Builder! ✨

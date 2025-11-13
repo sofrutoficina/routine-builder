@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="description" content="Constructor de Rutinas de Bienestar - Organiza tu día priorizando el autocuidado">
+    <meta name="theme-color" content="#6366f1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Routine Builder">
+    <title>Routine Builder - Constructor de Rutinas de Bienestar</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Iconos -->
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-72x72.png">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">
+                    <span class="logo-icon">✨</span>
+                    Routine Builder
+                </h1>
+                <nav class="nav">
+                    <button class="nav-btn active" data-view="today">Hoy</button>
+                    <button class="nav-btn" data-view="templates">Plantillas</button>
+                    <button class="nav-btn" data-view="dopamine">Momentos</button>
+                    <button class="nav-btn" data-view="settings">Ajustes</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+
+            <!-- Vista: Hoy (Rutina del día) -->
+            <section id="view-today" class="view active">
+                <div class="view-header">
+                    <h2>Mi Rutina de Hoy</h2>
+                    <div class="view-actions">
+                        <button class="btn btn-secondary" id="btn-load-template">
+                            📋 Cargar Plantilla
+                        </button>
+                        <button class="btn btn-primary" id="btn-save-routine">
+                            💾 Guardar Rutina
+                        </button>
+                    </div>
+                </div>
+
+                <div class="routine-builder">
+                    <!-- Panel lateral: Bloques disponibles -->
+                    <aside class="blocks-panel">
+                        <h3>Bloques de Actividad</h3>
+                        <p class="panel-hint">Arrastra los bloques a tu calendario</p>
+
+                        <div class="block-category">
+                            <div class="category-header trabajo">
+                                <span class="category-icon">💼</span>
+                                <span class="category-name">Trabajo</span>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="trabajo" data-duration="60">
+                                <div class="block-content">
+                                    <span class="block-icon">💼</span>
+                                    <span class="block-label">Trabajo (1h)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="trabajo" data-duration="120">
+                                <div class="block-content">
+                                    <span class="block-icon">💼</span>
+                                    <span class="block-label">Trabajo (2h)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                        </div>
+
+                        <div class="block-category">
+                            <div class="category-header movimiento">
+                                <span class="category-icon">🏃</span>
+                                <span class="category-name">Movimiento</span>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="movimiento" data-duration="15">
+                                <div class="block-content">
+                                    <span class="block-icon">🏃</span>
+                                    <span class="block-label">Ejercicio (15min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="movimiento" data-duration="30">
+                                <div class="block-content">
+                                    <span class="block-icon">🏃</span>
+                                    <span class="block-label">Ejercicio (30min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="movimiento" data-duration="60">
+                                <div class="block-content">
+                                    <span class="block-icon">🏃</span>
+                                    <span class="block-label">Ejercicio (1h)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                        </div>
+
+                        <div class="block-category">
+                            <div class="category-header descanso-activo">
+                                <span class="category-icon">🎨</span>
+                                <span class="category-name">Descanso Activo</span>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="descanso-activo" data-duration="30">
+                                <div class="block-content">
+                                    <span class="block-icon">🎨</span>
+                                    <span class="block-label">Hobby (30min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="descanso-activo" data-duration="60">
+                                <div class="block-content">
+                                    <span class="block-icon">🎨</span>
+                                    <span class="block-label">Hobby (1h)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                        </div>
+
+                        <div class="block-category">
+                            <div class="category-header descanso-pasivo">
+                                <span class="category-icon">🛋️</span>
+                                <span class="category-name">Descanso Pasivo</span>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="descanso-pasivo" data-duration="20">
+                                <div class="block-content">
+                                    <span class="block-icon">🛋️</span>
+                                    <span class="block-label">Siesta (20min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="descanso-pasivo" data-duration="30">
+                                <div class="block-content">
+                                    <span class="block-icon">🛋️</span>
+                                    <span class="block-label">Relajación (30min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                        </div>
+
+                        <div class="block-category">
+                            <div class="category-header conexion">
+                                <span class="category-icon">👥</span>
+                                <span class="category-name">Conexión Social</span>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="conexion" data-duration="30">
+                                <div class="block-content">
+                                    <span class="block-icon">👥</span>
+                                    <span class="block-label">Social (30min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="conexion" data-duration="60">
+                                <div class="block-content">
+                                    <span class="block-icon">👥</span>
+                                    <span class="block-label">Social (1h)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                        </div>
+
+                        <div class="block-category">
+                            <div class="category-header autocuidado">
+                                <span class="category-icon">🧘</span>
+                                <span class="category-name">Autocuidado</span>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="autocuidado" data-duration="15">
+                                <div class="block-content">
+                                    <span class="block-icon">🧘</span>
+                                    <span class="block-label">Meditación (15min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="autocuidado" data-duration="30">
+                                <div class="block-content">
+                                    <span class="block-icon">🧘</span>
+                                    <span class="block-label">Autocuidado (30min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="autocuidado" data-duration="60">
+                                <div class="block-content">
+                                    <span class="block-icon">🧘</span>
+                                    <span class="block-label">Autocuidado (1h)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                        </div>
+
+                        <div class="block-category">
+                            <div class="category-header crecimiento">
+                                <span class="category-icon">📚</span>
+                                <span class="category-name">Crecimiento</span>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="crecimiento" data-duration="30">
+                                <div class="block-content">
+                                    <span class="block-icon">📚</span>
+                                    <span class="block-label">Aprendizaje (30min)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                            <div class="block draggable" draggable="true" data-category="crecimiento" data-duration="60">
+                                <div class="block-content">
+                                    <span class="block-icon">📚</span>
+                                    <span class="block-label">Aprendizaje (1h)</span>
+                                </div>
+                                <button class="block-add-btn" title="Añadir a rutina">+</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Área principal: Calendario del día -->
+                    <div class="calendar-area">
+                        <div class="calendar-header">
+                            <h3 id="current-date">Martes, 12 de Noviembre 2025</h3>
+                            <div class="calendar-stats">
+                                <span class="stat">
+                                    <span class="stat-label">Bloques:</span>
+                                    <span class="stat-value" id="blocks-count">0</span>
+                                </span>
+                                <span class="stat">
+                                    <span class="stat-label">Completados:</span>
+                                    <span class="stat-value" id="blocks-completed">0</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Timeline del día (6am - 11pm) -->
+                        <div class="timeline" id="timeline">
+                            <!-- Los bloques se añadirán aquí dinámicamente -->
+                            <div class="timeline-placeholder">
+                                <p>👆 Arrastra bloques aquí para crear tu rutina</p>
+                                <p class="placeholder-hint">O carga una plantilla predefinida</p>
+                            </div>
+                        </div>
+
+                        <!-- Balance visual -->
+                        <div class="balance-chart">
+                            <h4>Balance de tu día</h4>
+                            <div class="balance-bar" id="balance-bar">
+                                <!-- Se llenará dinámicamente con porcentajes de cada categoría -->
+                            </div>
+                            <div class="balance-legend" id="balance-legend">
+                                <!-- Leyenda de colores -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vista: Plantillas -->
+            <section id="view-templates" class="view">
+                <div class="view-header">
+                    <h2>Plantillas de Rutinas</h2>
+                    <button class="btn btn-primary" id="btn-create-template">
+                        ➕ Nueva Plantilla
+                    </button>
+                </div>
+
+                <div class="templates-grid" id="templates-grid">
+                    <!-- Las plantillas se cargarán dinámicamente -->
+                </div>
+            </section>
+
+            <!-- Vista: Momentos de Dopamina -->
+            <section id="view-dopamine" class="view">
+                <div class="view-header">
+                    <h2>Momentos de Dopamina</h2>
+                    <p class="view-subtitle">Micro-pausas placenteras para tu día</p>
+                </div>
+
+                <div class="dopamine-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="5min">5 min</button>
+                    <button class="filter-btn" data-filter="10min">10 min</button>
+                    <button class="filter-btn" data-filter="15min">15 min</button>
+                </div>
+
+                <div class="dopamine-grid" id="dopamine-grid">
+                    <!-- Los momentos se cargarán dinámicamente -->
+                </div>
+            </section>
+
+            <!-- Vista: Ajustes -->
+            <section id="view-settings" class="view">
+                <div class="view-header">
+                    <h2>Ajustes</h2>
+                </div>
+
+                <div class="settings-panel">
+                    <div class="setting-group">
+                        <h3>Datos</h3>
+                        <button class="btn btn-secondary" id="btn-export">
+                            📥 Exportar Rutinas
+                        </button>
+                        <button class="btn btn-secondary" id="btn-import">
+                            📤 Importar Rutinas
+                        </button>
+                        <button class="btn btn-danger" id="btn-reset">
+                            🗑️ Restablecer Todo
+                        </button>
+                    </div>
+
+                    <div class="setting-group">
+                        <h3>Acerca de</h3>
+                        <p>Routine Builder v1.0</p>
+                        <p>Constructor de Rutinas de Bienestar</p>
+                        <p>Una herramienta para estructurar días balanceados que integren trabajo, descanso, conexión social y autocuidado.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Modal: Cargar Plantilla -->
+    <div class="modal" id="modal-load-template">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Cargar Plantilla</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-templates-list">
+                <!-- Lista de plantillas -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Editar Bloque -->
+    <div class="modal" id="modal-edit-block">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Editar Bloque</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="form-edit-block">
+                    <div class="form-group">
+                        <label for="block-title">Título:</label>
+                        <input type="text" id="block-title" placeholder="Ej: Yoga matutino">
+                    </div>
+                    <div class="form-group">
+                        <label for="block-start">Hora inicio:</label>
+                        <input type="time" id="block-start">
+                    </div>
+                    <div class="form-group">
+                        <label for="block-duration">Duración (minutos):</label>
+                        <input type="number" id="block-duration" min="5" step="5" value="30">
+                    </div>
+                    <div class="form-group">
+                        <label for="block-notes">Notas:</label>
+                        <textarea id="block-notes" rows="3" placeholder="Detalles opcionales..."></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-danger" id="btn-delete-block">Eliminar</button>
+                        <button type="submit" class="btn btn-primary">Guardar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast notifications -->
+    <div id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/storage.js"></script>
+    <script src="js/templates.js"></script>
+    <script src="js/dopamine.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
