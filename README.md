@@ -339,6 +339,47 @@ Esta es una aplicación de código abierto y offline.
 - Modificarla según tus necesidades
 - Reportar bugs (si la compartes en GitHub)
 
+---
+
+## 👨‍💻 Guías de Desarrollo
+
+Si quieres mejorar o personalizar la aplicación usando Claude Code:
+
+### 📚 Documentación Disponible:
+
+1. **[GUIA_DESARROLLO_COMPLETA.md](GUIA_DESARROLLO_COMPLETA.md)**
+   - Guía paso a paso para trabajar desde cualquier PC
+   - Instalación inicial de herramientas
+   - Flujo de trabajo diario con Git y GitHub
+   - Verificación y seguridad
+   - Solución de problemas comunes
+
+2. **[REFERENCIA_RAPIDA.md](REFERENCIA_RAPIDA.md)**
+   - Comandos esenciales en una página
+   - Checklist de verificación
+   - Flujo completo en 5 minutos
+   - Para tener impreso mientras trabajas
+
+3. **[EJEMPLOS_PRACTICOS.md](EJEMPLOS_PRACTICOS.md)**
+   - Ejemplos reales de cambios comunes
+   - Cómo pedir mejoras a Claude Code
+   - Plantillas de comunicación
+   - Casos de uso específicos
+
+### 🌐 URL Pública del Proyecto:
+
+```
+https://sofrutoficina.github.io/routine-builder/
+```
+
+### 🔗 Repositorio en GitHub:
+
+```
+https://github.com/sofrutoficina/routine-builder
+```
+
+---
+
 ## 📄 Licencia
 
 Creado para promover bienestar y autocuidado.
